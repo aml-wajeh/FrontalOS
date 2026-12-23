@@ -17,7 +17,7 @@ passlib[bcrypt]==1.7.4
 # dropped the `__about__` attribute passlib probes for). Pin below 4.1
 # until passlib ships a fix, or this will raise on the very first hash.
 bcrypt==4.0.1
-python-multipart==0.0.9
+python-multipart==0.0.31
 
 # AI / ML — Model 1 (tabular / XGBoost) and Model 2 (imaging / Keras CNN).
 # These are only imported lazily inside core/ai/*_service.py when a real
